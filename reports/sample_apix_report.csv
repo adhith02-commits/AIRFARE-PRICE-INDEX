@@ -1,0 +1,23 @@
+APIx — India's Real-Time Airfare Price Index (SIH26056 / Binary Beasts)
+Generated At,2026-12-06 05:48:04 UTC
+Index Date,2026-12-06
+Arithmetic Index (Tax-Inclusive),102.4306
+Arithmetic Index (Tax-Exclusive),102.6749
+Geometric Index (Tax-Inclusive),102.4281
+Daily Change (%),0.728
+Weekly Change (%),-0.73
+Monthly Change (%),N/A
+Data Quality Score (%),94.94
+Synthetic Demonstration Mode,Yes
+
+Route Code,Route Name,Weight,Index (Tax-Inclusive),Index (Tax-Exclusive),Avg Total Fare (INR),Avg Base Fare (INR),Avg Taxes (INR),Min Fare (INR),Max Fare (INR),Observations
+DEL-BOM,Delhi – Mumbai,0.18,102.6398,102.7997,9467.25,8331.49,956.53,7482.39,12659.71,24
+DEL-BLR,Delhi – Bengaluru,0.14,102.3959,102.6879,11684.51,10448.98,1042.83,9075.55,15527.83,25
+BOM-BLR,Mumbai – Bengaluru,0.13,101.6495,101.8832,8234.69,7158.41,889.03,6681.58,11749.68,24
+DEL-CCU,Delhi – Kolkata,0.1,101.7998,102.0775,10067.86,8897.03,979.23,7708.64,14011.87,25
+DEL-HYD,Delhi – Hyderabad,0.1,102.0229,102.2437,9793.48,8647.69,965.65,7618.22,14074.32,23
+BOM-MAA,Mumbai – Chennai,0.09,104.1879,104.699,9207.38,8071.23,939.04,7052.11,12191.8,25
+BLR-HYD,Bengaluru – Hyderabad,0.08,101.9796,102.2263,6994.74,5974.77,826.51,5440.43,9060.56,25
+MAA-CCU,Chennai – Kolkata,0.06,103.5074,103.5994,10383.0,9188.7,1012.45,7927.62,14302.81,25
+BOM-GOI,Mumbai – Goa,0.06,102.5444,102.7505,6761.86,5729.94,820.48,5123.55,9082.49,23
+DEL-COK,Delhi – Kochi,0.06,102.0828,102.2619,12880.69,11586.43,1099.47,9472.84,17460.53,25
