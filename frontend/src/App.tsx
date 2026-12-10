@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider } from '@/contexts/AuthContext';
 import { ThemeProvider } from '@/contexts/ThemeContext';
 import { ToastProvider } from '@/contexts/ToastContext';
@@ -61,6 +62,7 @@ export const App: React.FC = () => (
         </BrowserRouter>
       </AuthProvider>
     </ToastProvider>
+    <Analytics />
   </ThemeProvider>
 );
 
